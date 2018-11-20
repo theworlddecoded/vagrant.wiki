@@ -12,7 +12,7 @@ config.vm.network "private_network", type: "dhcp"
 ```
 
 ```less
-// reload machine
+// reload machine , equivalent to halt/up
 vagrant reload [id] or [name]
 
 // connect to machine
