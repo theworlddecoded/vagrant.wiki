@@ -2,7 +2,7 @@
 // all machines running
 vagrant global-status
 
-Vagrant file use DHCP
+Vagrantfile to use DHCP
 replace:
 # config.vm.network "private_network", ip: "192.168.33.10"
 with:
