@@ -17,4 +17,7 @@ vagrant reload [id] or [name]
 
 // connect to machine
 vagrant ssh
+
+// vagrant destroy machine
+vagrant destroy [id] or [name]
 ````
