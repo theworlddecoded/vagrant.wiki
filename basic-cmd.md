@@ -14,4 +14,7 @@ config.vm.network "private_network", type: "dhcp"
 ```less
 // reload machine
 vagrant reload [id] or [name]
+
+// connect to machine
+vagrant ssh
 ````
