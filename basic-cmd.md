@@ -1,13 +1,17 @@
 ```less
 // all machines running
 vagrant global-status
+```
 
-Vagrantfile to use DHCP
+### Vagrantfile to use DHCP
+```ini
 replace:
 # config.vm.network "private_network", ip: "192.168.33.10"
 with:
 config.vm.network "private_network", type: "dhcp"
+```
 
+```less
 // reload machine
 vagrant reload [id] or [name]
 ````
